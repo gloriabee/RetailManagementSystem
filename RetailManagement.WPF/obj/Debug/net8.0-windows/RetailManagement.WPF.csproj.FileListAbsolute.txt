@@ -20,3 +20,16 @@ E:\PortfolioProjects\RetailManagementSystemNew\RetailManagement.WPF\obj\Debug\ne
 E:\PortfolioProjects\RetailManagementSystemNew\RetailManagement.WPF\obj\Debug\net8.0-windows\ref\RetailManagement.WPF.dll
 E:\PortfolioProjects\RetailManagementSystemNew\RetailManagement.WPF\obj\Debug\net8.0-windows\Styles\Navigation.baml
 E:\PortfolioProjects\RetailManagementSystemNew\RetailManagement.WPF\obj\Debug\net8.0-windows\App.baml
+E:\PortfolioProjects\RetailManagementSystemNew\RetailManagement.WPF\obj\Debug\net8.0-windows\RetailManagement.WPF.sourcelink.json
+E:\PortfolioProjects\RetailManagementSystemNew\RetailManagement.WPF\obj\Debug\net8.0-windows\Components\StatsCard.g.cs
+E:\PortfolioProjects\RetailManagementSystemNew\RetailManagement.WPF\obj\Debug\net8.0-windows\Views\HomeView.g.cs
+E:\PortfolioProjects\RetailManagementSystemNew\RetailManagement.WPF\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+E:\PortfolioProjects\RetailManagementSystemNew\RetailManagement.WPF\obj\Debug\net8.0-windows\Components\StatsCard.baml
+E:\PortfolioProjects\RetailManagementSystemNew\RetailManagement.WPF\obj\Debug\net8.0-windows\Views\HomeView.baml
+E:\PortfolioProjects\RetailManagementSystemNew\RetailManagement.WPF\obj\Debug\net8.0-windows\Components\Chart.g.cs
+E:\PortfolioProjects\RetailManagementSystemNew\RetailManagement.WPF\obj\Debug\net8.0-windows\Components\Chart.baml
+E:\PortfolioProjects\RetailManagementSystemNew\RetailManagement.WPF\obj\Debug\net8.0-windows\Components\Item.g.cs
+E:\PortfolioProjects\RetailManagementSystemNew\RetailManagement.WPF\obj\Debug\net8.0-windows\Components\Item.baml
+E:\PortfolioProjects\RetailManagementSystemNew\RetailManagement.WPF\obj\Debug\net8.0-windows\Views\ProductsView.g.cs
+E:\PortfolioProjects\RetailManagementSystemNew\RetailManagement.WPF\obj\Debug\net8.0-windows\Views\ProductsView.baml
+E:\PortfolioProjects\RetailManagementSystemNew\RetailManagement.WPF\obj\Debug\net8.0-windows\Styles\Common.baml

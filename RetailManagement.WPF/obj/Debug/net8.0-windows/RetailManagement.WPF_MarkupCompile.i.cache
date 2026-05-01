@@ -10,11 +10,11 @@ none
 false
 TRACE;DEBUG;NET;NET8_0;NETCOREAPP;WINDOWS;WINDOWS7_0;NET5_0_OR_GREATER;NET6_0_OR_GREATER;NET7_0_OR_GREATER;NET8_0_OR_GREATER;NETCOREAPP3_0_OR_GREATER;NETCOREAPP3_1_OR_GREATER;WINDOWS7_0_OR_GREATER
 E:\PortfolioProjects\RetailManagementSystemNew\RetailManagement.WPF\App.xaml
-2-792852228
+8-276957192
 
-6-824136625
+16195789139
 198-486022583
-MainWindow.xaml;Styles\Navigation.xaml;
+Components\Chart.xaml;Components\Item.xaml;Components\StatsCard.xaml;MainWindow.xaml;Styles\Common.xaml;Styles\Navigation.xaml;Views\HomeView.xaml;Views\ProductsView.xaml;
 
 True
 

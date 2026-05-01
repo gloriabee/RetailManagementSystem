@@ -48,7 +48,8 @@
 
                 <!-- Menu Buttons -->
                 <!-- dashboard -->
-                <Button Style="{StaticResource NavButton}">
+                <Button Command="{Binding UpdateViewCommand}" CommandParameter="Home"
+                    Style="{StaticResource NavButton}">
                     <StackPanel>
 
                         <TextBlock Text="Dashboard" Style="{StaticResource NavMenuText}"/>
@@ -56,7 +57,8 @@
                 </Button>
 
                 <!-- products -->
-                <Button Style="{StaticResource NavButton}">
+                <Button Command="{Binding UpdateViewCommand}" CommandParameter="Products"
+                    Style="{StaticResource NavButton}">
                     <StackPanel>
 
                         <TextBlock Text="Products"  Style="{StaticResource NavMenuText}"/>
@@ -75,8 +77,8 @@
                     <GradientStop Color="#2C386C" Offset="1" />
                 </LinearGradientBrush>
             </Border.Background>
-            
-            
+
+            <ContentControl Content="{Binding SelectedViewModel}"/>
         </Border>
     </Grid>
 </Window>
